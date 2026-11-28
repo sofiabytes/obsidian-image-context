@@ -585,9 +585,9 @@ export class FileImportModal extends Modal {
 		const existingTag = this.exifData.get('tag');
 
 		if (existingTag !== undefined) {
-   			this.exifData.set('tag', (existingTag as string) + string_tags);
+   			this.exifData.set('tags', (existingTag as string) + string_tags);
 		} else {
-			this.exifData.set('tag', string_tags);
+			this.exifData.set('tags', string_tags);
 		}
 		
 		// --------------------------------------------------------
